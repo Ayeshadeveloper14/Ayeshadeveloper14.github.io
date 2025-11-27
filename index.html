@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://khalilahmad12.github.io/ak-logo/" />
+  <meta property="og:title" content="Ayesha Aslam | Full-Stack Developer" />
+  <meta property="og:description" content="Professional Full-Stack Developer - MERN Stack, React, Node.js, MongoDB." />
+  <meta property="og:image" content="https://khalilahmad12.github.io/ak-logo/logo.jpeg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://khalilahmad12.github.io/ak-logo/" />
+  <meta name="twitter:title" content="Ayesha Aslam | Full-Stack Developer" />
+  <meta name="twitter:description"
+    content="Building modern web applications using MERN Stack, React, Node.js, and cloud deployment." />
+  <meta name="twitter:image" content="https://khalilahmad12.github.io/ak-logo/logo.jpeg" />
+  <title> Ayesha/Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Font Awesome + Devicon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="icon" type="image/png" href="svg.jfif">
+</head>
+
+<body>
+  <header class="header">
+    <!-- Logo Left -->
+    <div class="logo">Ayesha.</div>
+
+    <!-- NAVBAR (fixed structure - required by JS) -->
+    <nav class="navbar" aria-label="Main Navigation">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Button Right (desktop) / Center (mobile) -->
+    <a href="#contact" class="btn">Start A Project</a>
+
+    <!-- Toggle (only visible on mobile) -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <i class="bi bi-grid"></i>
+    </button>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Hi, I'm <span>Ayesha</span></h2>
+      <h1>Creative Web Developer</h1>
+      <p> I design and build responsive, user-friendly websites and web applications that drive results and delight
+        users. Let's bring your digital vision to life! </p>
+      <a href="#projects" class="btn1">See My Project</a>
+    </div>
+    <!-- Floating shapes -->
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+    <div class="circle circle3"></div>
+    <div class="circle circle4"></div>
+    <div class="circle circle5"></div>
+    <div class="ring"></div>
+    <canvas id="waveCanvas"></canvas>
+  </section>
+
+  <section class="about-section" id="about">
+    <canvas id="lineCanvas"></canvas>
+    <div class="about-img">
+      <img src="girls.jpg" alt="Ayesha's Photo">
+    </div>
+    <div class="about-content">
+      <h2>About Me</h2>
+      <p> Hi, I'm <strong>Ayesha</strong> a passionate and results-oriented Web Developer with a knack for creating
+        dynamic and intuitive digital experiences. With a strong foundation in modern web technologies, I thrive on
+        transforming complex problems into elegant, efficient solutions. My experience spans various domains, including
+        developing solutions for fitness management, educational and travel platforms, and emerging blockchain
+        technologies. </p>
+      <a href="ayesha.pdf" target="_blank" class="btn2">Download My CV</a>
+    </div>
+  </section>
+
+  <section class="skills-section" id="skills">
+    <div class="skills-container">
+      <div class="skills-text">
+        <h2><span>My</span> Skills</h2>
+        <p> I’m a passionate Web Developer with a focus on creating modern, responsive, and visually engaging websites.
+          Below are some of my technical skills that help me bring ideas to life. </p>
+        <p> I love learning new technologies and improving my craft to deliver better digital experiences. </p>
+      </div>
+
+      <div class="skills-bars">
+        <div class="skill">
+          <div class="skill-info">
+            <span>HTML</span>
+            <span>95%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" data-width="95%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>CSS</span>
+            <span>90%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" data-width="90%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>JavaScript</span>
+            <span>85%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" data-width="85%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>React</span>
+            <span>80%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" data-width="80%"></div>
+          </div>
+        </div>
+        <div class="skill">
+          <div class="skill-info">
+            <span>Node.js</span>
+            <span>75%</span>
+          </div>
+          <div class="bar">
+            <div class="fill" data-width="75%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services-section">
+    <div class="container">
+      <h2 class="section-title">My <span>Services</span></h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <i class="fa-solid fa-pencil-ruler"></i>
+          <h3>UI/UX Design</h3>
+          <p>Designing intuitive, modern, and user-friendly interfaces that enhance user experience and engagement.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Web Development</h3>
+          <p>Building fully responsive and fast-loading websites using HTML, CSS, JavaScript, and React.js.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-laptop-code"></i>
+          <h3>Frontend Development</h3>
+          <p>Creating pixel-perfect, smooth, and high-performance user interfaces optimized for all devices.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-brands fa-node-js"></i>
+          <h3>Backend Development</h3>
+          <p>Developing secure and scalable backend systems using Node.js and Express for robust applications.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h3>Responsive Design</h3>
+          <p>Ensuring websites look beautiful and functional on every screen — from desktops to mobile devices.</p>
+        </div>
+        <div class="service-card">
+          <i class="fa-solid fa-rocket"></i>
+          <h3>Performance Optimization</h3>
+          <p>Improving load time, accessibility, and SEO ranking through advanced optimization techniques.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section" id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="project.png" alt="Project 1">
+        <h4>FitLife Gym Management</h4>
+        <p>A platform for gym owners to manage memberships, schedules, and trainers.</p>
+        <div>
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">MongoDB</span>
+        </div>
+        <div>
+          <a href="#" class="btn btn-gradient">Live Demo</a>
+          <a href="#" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="project 1.jpg" alt="Project 2">
+        <h4>EduVoyage Platform</h4>
+        <p>Platform for discovering courses and booking educational trips.</p>
+        <div>
+          <span class="tech-badge">Vue.js</span>
+          <span class="tech-badge">Python</span>
+          <span class="tech-badge">Django</span>
+        </div>
+        <div>
+          <a href="#" class="btn btn-gradient">Live Demo</a>
+          <a href="#" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="project3.jpg" alt="Project 3">
+        <h4>ChainSecure Ledger</h4>
+        <p>Decentralized app for asset tracking using blockchain and smart contracts.</p>
+        <div>
+          <span class="tech-badge">Solidity</span>
+          <span class="tech-badge">React</span>
+          <span class="tech-badge">IPFS</span>
+        </div>
+        <div>
+          <a href="#" class="btn btn-gradient">Live Demo</a>
+          <a href="#" class="btn btn-outline">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <p class="mini-title">LET'S CONNECT</p>
+      <h2 class="section-title">Get <span>In Touch </span></h2>
+      <p class="section-subtitle">
+        Have a project in mind or just want to say hi? Feel free to reach out!
+      </p>
+
+      <form class="contact-form">
+        <div class="form-row">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-row">
+          <input type="text" id="subject" placeholder="Subject" required>
+          <input type="text" id="phone" placeholder="Phone (optional)">
+        </div>
+        <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit" class="btn3">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <h1>Ayesha</h1>
+          <h4>Crafting Digital Experiences with Code & Creativity</h4>
+          <p>
+            Passionate about building innovative and user-friendly web solutions, from portfolios to web apps. Let's
+            collaborate to bring your ideas to life.
+          </p>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/share/17j2Bbe9ys/">
+              <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://github.com/Ayeshadeveloper14">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/ayesha-ashi-9971a9397">
+              <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://wa.me/923298102474" target="_blank" class="btn4">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3 class="gradient-text">Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Get In Touch</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan (Remote Ready)</p>
+          <p><i class="fas fa-envelope"></i> ayeshaweb16@gmail.com</p>
+          <p><i class="fab fa-whatsapp"></i> +92 3298102474</p>
+          <div class="policy">
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright © 2025 <span>Ayesha</span>. All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chat Icon -->
+  <div id="chat-icon" class="chat-icon">💬</div>
+  <div id="chat-box" class="chat-box hidden">
+    <div class="chat-header">
+      <span>Chat with Ayesha</span>
+      <button id="close-chat" class="close-btn">×</button>
+    </div>
+    <div id="chat-body" class="chat-body"></div>
+    <div class="chat-input">
+      <input id="user-input" type="text" placeholder="Type message...">
+      <button id="send-btn">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
